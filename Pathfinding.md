@@ -1,1 +1,1 @@
-This wiki page will detail chronologically how we implemented the pathfinding algorithm and oriented it to the rest of the project.
+This wiki page will detail chronologically how we implemented the pathfinding algorithm and oriented it to the rest of the project. -RL
