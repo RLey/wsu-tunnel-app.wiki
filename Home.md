@@ -10,3 +10,4 @@ http://farm4.static.flickr.com/3447/3709727339_7126f01019.jpg
 
 https://prettier.io/
 
+https://medium.com/quick-code/how-to-integrate-eslint-prettier-in-react-6efbd206d5c4
